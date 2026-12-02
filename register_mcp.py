@@ -27,6 +27,7 @@ payload = {
     "url": MCP_ENDPOINT,
     "transport": "http",
     "allow_all_keys": False,  # not needed since we include it in the "public" access group
+    "auth_type": "none",
     "static_headers": {
         "Authorization": f"Basic {MCP_AUTH}"
     }
